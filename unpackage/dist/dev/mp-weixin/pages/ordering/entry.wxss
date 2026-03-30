@@ -1,0 +1,83 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		padding: 32rpx 24rpx 120rpx;
+		box-sizing: border-box;
+		display: flex;
+		flex-direction: column;
+}
+.card {
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.04);
+		padding: 24rpx 28rpx;
+		box-sizing: border-box;
+}
+.table-card {
+		margin-bottom: 24rpx;
+}
+.restaurant-name {
+		font-size: 36rpx;
+		font-weight: 600;
+		color: #333333;
+		margin-bottom: 16rpx;
+		text-align: center;
+}
+.table-label {
+		font-size: 24rpx;
+		color: #999999;
+		text-align: center;
+}
+.table-name {
+		font-size: 30rpx;
+		color: #333333;
+		margin-top: 8rpx;
+		text-align: center;
+}
+.welcome-card {
+		margin-bottom: 24rpx;
+}
+.welcome-title {
+		font-size: 30rpx;
+		color: #333333;
+		margin-bottom: 8rpx;
+}
+.welcome-subtitle {
+		font-size: 24rpx;
+		color: #999999;
+}
+.member-summary {
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		padding: 20rpx 28rpx;
+		margin-bottom: 40rpx;
+		display: flex;
+		justify-content: space-around;
+}
+.member-stat {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+}
+.stat-number {
+		font-size: 28rpx;
+		color: #333333;
+		margin-bottom: 4rpx;
+}
+.stat-label {
+		font-size: 22rpx;
+		color: #999999;
+}
+.bottom-area {
+		margin-top: auto;
+}
+.primary-btn {
+		width: 100%;
+		height: 88rpx;
+		line-height: 88rpx;
+		border-radius: 999rpx;
+		background-color: #C8A057;
+		color: #FFFFFF;
+		font-size: 32rpx;
+}

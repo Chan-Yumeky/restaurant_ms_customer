@@ -1,0 +1,134 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		display: flex;
+		flex-direction: column;
+}
+.header {
+		padding: 24rpx 24rpx 12rpx;
+}
+.restaurant-name {
+		font-size: 32rpx;
+		color: #333333;
+		margin-bottom: 6rpx;
+}
+.table-info {
+		font-size: 24rpx;
+		color: #999999;
+}
+.content {
+		flex: 1;
+		display: flex;
+}
+.category-list {
+		width: 180rpx;
+		background-color: #F8F6F1;
+}
+.category-item {
+		padding: 26rpx 12rpx;
+		font-size: 26rpx;
+		color: #666666;
+		text-align: center;
+}
+.category-item.active {
+		background-color: #FFFFFF;
+		color: #C8A057;
+		font-weight: 600;
+}
+.menu-list {
+		flex: 1;
+		background-color: #FFFFFF;
+		padding: 16rpx 16rpx 80rpx;
+		box-sizing: border-box;
+}
+.menu-item {
+		display: flex;
+		padding: 16rpx 0;
+		border-bottom-width: 1rpx;
+		border-bottom-style: solid;
+		border-bottom-color: #F0F0F0;
+}
+.menu-image {
+		width: 140rpx;
+		height: 140rpx;
+		border-radius: 12rpx;
+		margin-right: 16rpx;
+		background-color: #F5F5F5;
+}
+.menu-info {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+}
+.menu-name {
+		font-size: 28rpx;
+		color: #333333;
+		margin-bottom: 12rpx;
+}
+.menu-price {
+		font-size: 26rpx;
+		color: #C8A057;
+		margin-bottom: 12rpx;
+}
+.menu-actions {
+		margin-top: auto;
+		display: flex;
+		justify-content: flex-end;
+		align-items: center;
+}
+.add-btn {
+		background-color: #C8A057;
+		color: #FFFFFF;
+		border-radius: 999rpx;
+		padding: 0 24rpx;
+		font-size: 26rpx;
+}
+.quantity-box {
+		display: flex;
+		align-items: center;
+		border-radius: 999rpx;
+		border-width: 1rpx;
+		border-style: solid;
+		border-color: #C8A057;
+		padding: 4rpx 8rpx;
+}
+.qty-btn {
+		font-size: 26rpx;
+		color: #C8A057;
+		padding: 0 12rpx;
+}
+.qty-number {
+		font-size: 26rpx;
+		color: #333333;
+		padding: 0 8rpx;
+}
+.cart-fab {
+		position: fixed;
+		right: 32rpx;
+		bottom: 48rpx;
+		width: 100rpx;
+		height: 100rpx;
+		border-radius: 50rpx;
+		background-color: #C8A057;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+}
+.cart-icon {
+		color: #FFFFFF;
+		font-size: 40rpx;
+}
+.cart-badge {
+		position: absolute;
+		top: 8rpx;
+		right: 12rpx;
+		min-width: 32rpx;
+		height: 32rpx;
+		border-radius: 16rpx;
+		background-color: #FF4D4F;
+		color: #FFFFFF;
+		font-size: 20rpx;
+		text-align: center;
+		line-height: 32rpx;
+}

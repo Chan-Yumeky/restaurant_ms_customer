@@ -1,0 +1,25 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		padding: 24rpx;
+		box-sizing: border-box;
+}
+.card {
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		padding: 20rpx 24rpx;
+		box-sizing: border-box;
+}
+.card-title {
+		font-size: 28rpx;
+		color: #333333;
+		margin-bottom: 12rpx;
+}
+.row {
+		display: flex;
+		justify-content: space-between;
+		font-size: 24rpx;
+		color: #555555;
+		margin-bottom: 4rpx;
+}

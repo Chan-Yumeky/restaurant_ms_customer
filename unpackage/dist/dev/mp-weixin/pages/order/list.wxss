@@ -1,0 +1,64 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		padding: 24rpx;
+		box-sizing: border-box;
+}
+.header {
+		margin-bottom: 16rpx;
+}
+.title {
+		font-size: 32rpx;
+		color: #333333;
+		margin-bottom: 4rpx;
+}
+.subtitle {
+		font-size: 24rpx;
+		color: #999999;
+}
+.list {
+		max-height: 100%;
+}
+.order-card {
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		padding: 20rpx 24rpx;
+		box-sizing: border-box;
+		margin-bottom: 16rpx;
+}
+.order-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-bottom: 12rpx;
+}
+.order-store {
+		font-size: 28rpx;
+		color: #333333;
+}
+.order-status {
+		font-size: 24rpx;
+		color: #999999;
+}
+.order-body {
+		font-size: 24rpx;
+		color: #555555;
+}
+.order-line {
+		display: flex;
+		justify-content: space-between;
+		margin-bottom: 4rpx;
+}
+.order-footer {
+		margin-top: 12rpx;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		font-size: 26rpx;
+		color: #333333;
+}
+.detail-link {
+		font-size: 24rpx;
+		color: #C8A057;
+}

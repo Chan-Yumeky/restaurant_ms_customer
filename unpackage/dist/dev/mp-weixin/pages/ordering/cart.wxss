@@ -1,0 +1,125 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		display: flex;
+		flex-direction: column;
+}
+.header {
+		padding: 24rpx 24rpx 12rpx;
+}
+.title {
+		font-size: 32rpx;
+		color: #333333;
+		margin-bottom: 4rpx;
+}
+.subtitle {
+		font-size: 24rpx;
+		color: #999999;
+}
+.cart-list {
+		flex: 1;
+		margin: 16rpx 24rpx;
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		padding: 16rpx 20rpx;
+		box-sizing: border-box;
+}
+.cart-item {
+		display: flex;
+		padding: 16rpx 0;
+		border-bottom-width: 1rpx;
+		border-bottom-style: solid;
+		border-bottom-color: #F0F0F0;
+}
+.cart-item:last-child {
+		border-bottom-width: 0;
+}
+.item-image {
+		width: 120rpx;
+		height: 120rpx;
+		border-radius: 12rpx;
+		margin-right: 16rpx;
+		background-color: #F5F5F5;
+}
+.item-info {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+}
+.item-name {
+		font-size: 28rpx;
+		color: #333333;
+		margin-bottom: 12rpx;
+}
+.item-meta {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-top: auto;
+}
+.item-price {
+		font-size: 26rpx;
+		color: #C8A057;
+}
+.item-qty {
+		display: flex;
+		align-items: center;
+		border-radius: 999rpx;
+		border-width: 1rpx;
+		border-style: solid;
+		border-color: #C8A057;
+		padding: 4rpx 8rpx;
+}
+.qty-btn {
+		font-size: 26rpx;
+		color: #C8A057;
+		padding: 0 10rpx;
+}
+.qty-number {
+		font-size: 26rpx;
+		color: #333333;
+		padding: 0 8rpx;
+}
+.footer {
+		padding: 16rpx 24rpx 32rpx;
+		background-color: #F7F5F2;
+}
+.summary {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-bottom: 16rpx;
+		font-size: 26rpx;
+		color: #333333;
+}
+.amount {
+		color: #C8A057;
+		font-weight: 600;
+}
+.footer-buttons {
+		display: flex;
+		justify-content: space-between;
+}
+.secondary-btn {
+		flex: 1;
+		height: 80rpx;
+		line-height: 80rpx;
+		border-radius: 999rpx;
+		border-width: 1rpx;
+		border-style: solid;
+		border-color: #C8A057;
+		color: #C8A057;
+		background-color: #FFFFFF;
+		margin-right: 16rpx;
+		font-size: 28rpx;
+}
+.primary-btn {
+		flex: 1;
+		height: 80rpx;
+		line-height: 80rpx;
+		border-radius: 999rpx;
+		background-color: #C8A057;
+		color: #FFFFFF;
+		font-size: 28rpx;
+}

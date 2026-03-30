@@ -1,0 +1,73 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		padding: 24rpx;
+		box-sizing: border-box;
+}
+.scroll {
+		max-height: 100%;
+}
+.card {
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		padding: 20rpx 24rpx;
+		box-sizing: border-box;
+		margin-bottom: 16rpx;
+}
+.card-title {
+		font-size: 28rpx;
+		color: #333333;
+		margin-bottom: 12rpx;
+}
+.item {
+		display: flex;
+		padding: 12rpx 0;
+		border-bottom-width: 1rpx;
+		border-bottom-style: solid;
+		border-bottom-color: #F0F0F0;
+}
+.item:last-child {
+		border-bottom-width: 0;
+}
+.item-image {
+		width: 120rpx;
+		height: 120rpx;
+		border-radius: 12rpx;
+		margin-right: 16rpx;
+		background-color: #F5F5F5;
+}
+.item-info {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+}
+.item-name {
+		font-size: 28rpx;
+		color: #333333;
+		margin-bottom: 8rpx;
+}
+.item-meta {
+		display: flex;
+		justify-content: space-between;
+		font-size: 24rpx;
+		color: #666666;
+		margin-top: auto;
+}
+.price {
+		color: #C8A057;
+}
+.card-footer {
+		margin-top: 12rpx;
+		display: flex;
+		justify-content: space-between;
+		font-size: 24rpx;
+		color: #333333;
+}
+.info-row {
+		display: flex;
+		justify-content: space-between;
+		font-size: 24rpx;
+		color: #555555;
+		margin-bottom: 4rpx;
+}

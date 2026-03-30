@@ -1,0 +1,83 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		padding: 24rpx;
+		box-sizing: border-box;
+		display: flex;
+		flex-direction: column;
+}
+.header {
+		margin-bottom: 16rpx;
+}
+.title {
+		font-size: 32rpx;
+		color: #333333;
+		margin-bottom: 4rpx;
+}
+.subtitle {
+		font-size: 24rpx;
+		color: #999999;
+}
+.card {
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		padding: 24rpx 28rpx;
+		box-sizing: border-box;
+}
+.row {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		font-size: 26rpx;
+		color: #333333;
+		margin-bottom: 16rpx;
+}
+.row.total {
+		margin-top: 12rpx;
+		border-top-width: 1rpx;
+		border-top-style: solid;
+		border-top-color: #F0F0F0;
+		padding-top: 16rpx;
+}
+.strong {
+		font-weight: 600;
+}
+.amount {
+		color: #C8A057;
+		font-size: 32rpx;
+		font-weight: 600;
+}
+.tips {
+		margin-top: 16rpx;
+		font-size: 22rpx;
+		color: #999999;
+}
+.footer-buttons {
+		margin-top: auto;
+		padding-top: 24rpx;
+		display: flex;
+		justify-content: space-between;
+}
+.secondary-btn {
+		flex: 1;
+		height: 80rpx;
+		line-height: 80rpx;
+		border-radius: 999rpx;
+		border-width: 1rpx;
+		border-style: solid;
+		border-color: #C8A057;
+		color: #C8A057;
+		background-color: #FFFFFF;
+		margin-right: 16rpx;
+		font-size: 28rpx;
+}
+.primary-btn {
+		flex: 1;
+		height: 80rpx;
+		line-height: 80rpx;
+		border-radius: 999rpx;
+		background-color: #C8A057;
+		color: #FFFFFF;
+		font-size: 28rpx;
+}

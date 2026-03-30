@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/ordering/entry",
+    "pages/ordering/menu",
+    "pages/ordering/cart",
+    "pages/ordering/checkout",
+    "pages/order/list",
+    "pages/order/detail",
+    "pages/member/auth",
+    "pages/member/profile",
+    "pages/reserve/casual-form",
+    "pages/reserve/casual-list",
+    "pages/reserve/casual-detail",
+    "pages/reserve/banquet-form",
+    "pages/reserve/banquet-list",
+    "pages/reserve/banquet-detail"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "人人臻品盛宴",
+    "navigationBarBackgroundColor": "#F7F5F2",
+    "backgroundColor": "#F7F5F2"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#C8A057",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/logo.png",
+        "selectedIconPath": "static/logo.png"
+      },
+      {
+        "pagePath": "pages/member/profile",
+        "text": "我的",
+        "iconPath": "static/logo.png",
+        "selectedIconPath": "static/logo.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

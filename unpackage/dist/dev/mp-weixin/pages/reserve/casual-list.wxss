@@ -1,0 +1,39 @@
+
+.page {
+		min-height: 100vh;
+		background-color: #F7F5F2;
+		padding: 24rpx;
+		box-sizing: border-box;
+}
+.header {
+		margin-bottom: 16rpx;
+}
+.title {
+		font-size: 32rpx;
+		color: #333333;
+		margin-bottom: 4rpx;
+}
+.subtitle {
+		font-size: 24rpx;
+		color: #999999;
+}
+.list {
+		max-height: 100%;
+}
+.reserve-card {
+		background-color: #FFFFFF;
+		border-radius: 24rpx;
+		padding: 20rpx 24rpx;
+		box-sizing: border-box;
+		margin-bottom: 16rpx;
+		font-size: 24rpx;
+		color: #555555;
+}
+.row {
+		display: flex;
+		justify-content: space-between;
+		margin-bottom: 4rpx;
+}
+.status {
+		color: #C8A057;
+}
